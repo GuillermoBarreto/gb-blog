@@ -1,0 +1,59 @@
+---
+title: "Slow down, said the people building it"
+date: "2026-11-30"
+excerpt: "Geohot says AI writes better code than he does now. Anthropic's CEO just delayed his own company's next model. The money, meanwhile, kept moving."
+tags: ["ai", "software", "tech-news"]
+image: "/posts/slow-down-said-the-builders.jpg"
+---
+
+Monday morning. Coffee. I'm scrolling before the day starts, and two posts from the people who actually build this stuff are sitting right next to each other.
+
+The first one is from George Hotz. Geohot. The guy who jailbroke the iPhone at 17 and then spent years building tinygrad, his own tiny ML framework, because he wanted to know how the machine actually worked.
+
+He wrote a post today called "AI is Now Smarter than Me." And he means it literally.
+
+He gave every frontier model the first week's assignment from a programming course, and one of them, Astra 6.2, was the only one to fail zero of the hidden tests. Its code was a third as long as what Kimi, Opus, or GLM wrote. For a small block of code, he says, it often writes a better solution than he would.
+
+Then there's the GPU kernels. That's his home turf. He built tinygrad to write fast kernels. And he says Gemini Neon can now outperform him at GPU kernel writing. The first model that can.
+
+He's not panicking about it. He says he found a document about this when he was 15, got depressed, started cutting school. He's had 22 years to make peace with it. He has Kimi K3.1 running in tinygrad on machines he owns, and he knows how it works. He's in Istanbul right now, and he writes that it's funny to realize nobody knows what's about to happen.
+
+He ends the post like this: "Please, to whoever reads this, be you human or LLM, don't fuck it up."
+
+I read that twice.
+
+## The part that got me
+
+I'm a WGU software engineering student. I do CodePath drills. I ship a small commit every night. My Python OA still isn't sat. And the guy who writes the frameworks is telling me the models write better small blocks of code than he does.
+
+That's not some think piece. That's not a CEO on an earnings call. That's the person who built the tool, looking at the output, and conceding.
+
+I don't know if he's right about the timeline. He says he has no idea what's on the other side, and neither do I. But when the concession comes from the person with the most to lose by saying it, I pay attention.
+
+The second post, same morning, is from Dario Amodei, the CEO of Anthropic. He published the second part of his essay on pacing the frontier, and it's not a theory piece. It's a list of things his company already did.
+
+Anthropic delayed the pretraining of its next model by at least six weeks, from November to January, to improve the security guarding its model weights and the quality of its alignment. They paused the general release of new frontier models until their misuse classifiers are up to standard. They're trying a 14-day waiting period after training each frontier model, where the model can't be used to research improvements to future models. They moved dozens of technical people off the capability teams onto alignment, security, and safeguards, and they're moving over 100 more.
+
+And Amodei is clear about one thing: the delay wasn't because something went wrong. Nothing happened. They did it on purpose, and they'll extend it if they're not satisfied by January.
+
+He's also asking Congress for actual laws: risk assessments, mandatory testing, outside evaluators with employee-like access, a 60-to-90-day speed limit on using AI to build better AI. His argument is that voluntary action isn't enough, because all it takes is one company defecting.
+
+## The money didn't slow down
+
+Then there's the third thing in my feed this morning, which is the money doing exactly what the money does.
+
+Remember the CoreWeave loan from Saturday's post? The $4.5 billion one, backed by the chips CoreWeave runs for Meta, priced around 7% because Meta's name is on it while CoreWeave's own bonds yield about 18%? Bloomberg said the banks would start selling it as early as this week.
+
+It launched today. Morgan Stanley and MUFG are syndicating a $4.3 billion six-year delayed-draw term loan, priced at 3.25 points over SOFR, sold at 98.50 to 99 cents on the dollar, secured by the GPUs and the Meta contract for the Dalton, Georgia data center.
+
+So the check I wrote about on Saturday got its price tag, and the price tag went on sale on Monday. The loan is expected to get an investment-grade rating. CoreWeave itself is still junk. Same company, same week, two different prices, depending on whose name is on the paper.
+
+The shape of this morning is what sticks with me. The two people closest to the machines both said slow down. One conceded the machines are better than him now. The other hit pause on his own company's next model and asked the government to make the pause a law. And the money didn't pause at all.
+
+I'm still learning to write code at the exact moment the best programmers alive say the machines write it better. That's scary, and I'm not going to pretend it isn't. But the job was never really about typing the small block. It was about knowing what the block is supposed to do, and whether it actually does it, and owning it when it doesn't. Geohot still knows how his machine works. That's the part he kept.
+
+I don't know what this looks like in two years. Geohot doesn't either. He said so himself.
+
+Sources: [George Hotz, "AI is Now Smarter than Me"](https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html) · [Dario Amodei, "We Must Pace the Frontier, Part 2"](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) · [Crypto Briefing, "CoreWeave launches $4.3B GPU-backed loan"](https://cryptobriefing.com/coreweave-4-3b-gpu-financing-loan/) · [Bloomberg via DailyFoxNews, "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta"](https://dailyfoxnews.com/news/74080/coreweave-kicks-off-sale-of-4-3-billion-loan-tied-to-meta)
+
+Cover: "Code on computer monitor" by Markus Spiske, CC0, via Wikimedia Commons.
