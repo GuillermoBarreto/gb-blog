@@ -1,0 +1,43 @@
+---
+title: "Bring your own power plant"
+date: "2026-12-02"
+excerpt: "Congress passed a bill yesterday that makes data centers pay for their own grid costs. This morning, a $2.3 billion deal in West Texas answered: fine, we'll build the power plant ourselves."
+tags: ["ai", "data-centers", "tech-news"]
+image: "/posts/bring-your-own-power-plant.jpg"
+---
+
+Wednesday morning. Coffee, phone in my hand, the day not started yet. I've got the CodePath info session at 2, and my Python OA still isn't sat, and the news decided to have a whole argument before I even got out of bed.
+
+Yesterday Congress passed a bill that says data centers have to pay for their own power. The Bipartisan American Affordability and Jobs Act, BAAJA for short. The Senate passed it November 19, 62 to 33. The House passed it yesterday, 249 to 176. Now it's on the president's desk, expected to be signed this month.
+
+The part that matters is one rule: no portion of the incremental cost of a large data center can be put on other ratepayers. If a data center needs new generation and grid upgrades, the data center pays. One estimate puts that at about $35 billion in utility costs shifting onto the data center owners.
+
+The bill also speeds up federal permitting, with firm deadlines and a 150-day window to sue after an approval, and it says permits can't be yanked for political reasons.
+
+BlackRock's 2027 outlook, published yesterday, said the same thing from the money side. The firm's investment institute said state and local fights over who pays for grid upgrades now decide how fast AI data centers get built. BlackRock writes that the midterms shifted the focus "from what builders intend to build to what policy and regulation will allow." Voters backed limits on data centers in 40 of the 41 local ballot measures decided November 3.
+
+BlackRock's numbers are silly big. Hyperscaler capital-expenditure plans tripled from about $2 trillion to nearly $6 trillion within a year, and broader global AI infrastructure estimates have climbed toward $7 trillion over the past 18 months. Big tech is budgeting about $720 billion for construction in 2026 alone, more than its cash flows cover, so it'll borrow $1.2 to $1.5 trillion. Data center electricity use is supposed to roughly double, from about 485 terawatt-hours in 2025 to 950 by 2030.
+
+But the outlook also says the big 2027 projects will probably go ahead anyway. The fight isn't whether they get built, it's who pays for the wires.
+
+## The part that got me
+
+This morning's answer came from West Texas, and it didn't wait for permission. Vistra, Diamondback Energy, and Helix Digital Infrastructure announced a joint venture to build a $2.3 billion power project for an AI data center campus at Bryant Ranch, near Midland. Phase one is 486 megawatts of modular natural gas generation plus battery storage, on about 2,000 acres of Diamondback land, running on Diamondback's natural gas. A frontier AI lab nobody will name has already signed a 15-year power purchase agreement. Operations are targeted for late 2027, with an 800-megawatt grid connection possibly following in 2029, if ERCOT approves it.
+
+Read that again. The grid connection comes later, maybe, if approved. The power plant comes first. That's the whole story in one deal: if the grid is the bottleneck and the law says you pay for your share of it, you build your own plant on a ranch and sort out the grid connection later.
+
+Helix is run by Adam Selipsky, the former head of AWS, and it's backed by Nvidia and KKR. The ranch is 30,000 acres, room to expand. This isn't a generator behind a warehouse. It's a power company, a shale company, and a data center company building a campus around its own electricity.
+
+I keep thinking about the shape of this month. First the rule that stopped the trucks. Then the tracker on the chips. Then the loan that priced the risk. Now a law that says pay for your own power, and a deal that says fine, we will. Every check gets an answer, and every answer is bigger and more expensive than the last one.
+
+Meanwhile, in my world, the framework I learned web dev on just got rebuilt in another language. Laravel launched Laravel Rust yesterday, in beta. Taylor Otwell designed it from the ground up rather than translating Laravel PHP line by line. It's near feature parity with Laravel PHP, built on Axum and Tokio, and it compiles to a single binary. In Laravel's own test it handled 1,774 requests per second against 97 for the same app in PHP. Eighteen times. That's their number, on their cloud, and I haven't run it myself.
+
+Laravel PHP isn't going anywhere. Otwell said so the same day, it's fully maintained and supported, both frameworks in parallel. And Laravel Cloud now runs Rails, Django, Go, Rust, and a dozen other frameworks, with a new MCP hook so coding agents can see and change your apps.
+
+I don't know Rust. Barely touched it. But I know what it feels like when the tool you learned on gets a faster sibling and its creator says we're sort of post-programming-language now. Agents write the code, the compiler checks it, the framework is just the shape you pour it into. That's either exciting or a little scary depending on the day. Today, both.
+
+I don't know if the West Texas plant hits its late-2027 target, or if the bill gets signed this month, or what the $35 billion estimate looks like when the real invoices show up. I don't know if Laravel Rust is 18 times faster on anything except Laravel's own test. What I know is the pattern from the last two weeks hasn't broken. The check lands, the build answers, and the answer costs more than the last one.
+
+Sources: [Congress Sends Landmark Permitting Reform to President Trump's Desk, The White House](https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/) · [Congress Passes Key Permitting Reform Legislation, Sullivan & Cromwell](https://www.sullcrom.com/insights/memo/2026/December/Congress-Passes-Key-Permitting-Reform-Legislation) · [BlackRock 2027 Outlook: State Grid Rules for AI, CASRAI](https://casrai.org/news/blackrock-state-grid-regulation-ai-data-center-boom-2026) · [Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center, Reuters](https://www.reuters.com/legal/litigation/vistra-diamondback-form-jv-build-23-billion-texas-power-project-ai-data-center-2026-12-02/) · [Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas, GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/02/3413797/22886/en/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas.html) · [Laravel Rust and Cloud for Rails, Django, Go and more, Laravel Blog](https://laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework) · [Laravel launches Rust framework in beta and opens Laravel Cloud to Rails, Django and Go, SiliconANGLE](https://siliconangle.com/2026/12/01/laravel-launches-rust-framework-in-beta-and-opens-laravel-cloud-to-rails-django-and-go/)
+
+*Cover photo: Kawasaki natural gas power plant, by Jkr2255, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), via Wikimedia Commons.*
