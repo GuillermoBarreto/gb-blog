@@ -1,0 +1,49 @@
+---
+title: "Seventeen billion, zero megawatts"
+date: "2026-12-03"
+excerpt: "Google announced a $17 billion data center campus in Georgia yesterday and promised to pay for its own power. The one number that would let anyone check that promise is the one nobody published."
+tags: ["ai", "data-centers", "tech-news"]
+image: "/posts/seventeen-billion-no-megawatts.jpg"
+---
+
+Thursday morning. Coffee, phone in my hand, same as always. My Python OA still isn't sat, I still ship a little code every night, and the news is still arguing about the same thing it argued about yesterday. Only the numbers got bigger.
+
+On Tuesday Congress passed a bill that says data centers have to pay for their own power. I wrote about it yesterday. This morning Google answered: $17 billion.
+
+Google is building a new data center campus in Columbia County, Georgia. Seventeen billion dollars. Thousands of construction jobs, 450 long-term roles, $15 million in energy impact funding for Georgia households, and a million for electrician apprenticeships, aiming to train more than 2,700 new apprentices by 2030.
+
+And the people on stage said the right thing. Google's Will Conkling said the company has committed to pay for the power it uses so the cost doesn't shift onto residents' bills. Georgia Power's Aaron Mitchell said "growth pays for growth."
+
+I believe them. Sort of. Because there's a hole in the middle of the promise, and it's the only number that matters. Nobody will say how many megawatts the campus draws. Not Google. Google's own announcement doesn't mention who pays for power at all, and it doesn't give a load figure. No source I could find states one.
+
+So the pledge is: we'll pay for our power. The check on that pledge is: how much power. And that number isn't public. You can't verify a promise when the variable is missing. Without a load figure, a ratepayer can't check the pledge against any bill or contract.
+
+The filings make it weirder. A federal permit notice from October lists at least 27 million square feet of data center space across 12 buildings, on about 3,152 acres. Earlier reports said 8 million square feet. Same project, more than three times the size, and nobody has reconciled the two. The campus also comes with two new substations, and the permit decision is still pending.
+
+Georgia Power has signed data center contracts totaling more than 9,000 megawatts. The only new power supply disclosed alongside this announcement is 96 megawatts of nuclear uprates at Plants Hatch and Vogtle. That's about one percent of the contracted load. The gap between what got announced and what got explained is the whole story.
+
+And Georgia's governor-elect, Keisha Lance Bottoms, has proposed a moratorium on data center construction in the state. So Google announced its biggest Georgia bet a month after an election that put a moratorium on the table. The build didn't slow down. It sped up.
+
+## The other two answers
+
+If the ground is the problem, there were two more answers this week, and neither one stays on the ground either.
+
+Nvidia and SpaceX announced Kyber Galaxy on Tuesday, a space version of Nvidia's Vera Rubin NVL72 system, codesigned for SpaceX's Starmind satellites. Seventy-two Rubin GPUs and 36 Vera CPUs in one box, the same compute density as the land version in a third of the size, built to survive radiation, cooled by liquid loops and radiators that dump heat into the vacuum, powered entirely by solar.
+
+I wrote about Starmind last week, when the FCC approved up to a million orbital compute modules. The first satellite isn't due until 2033. It's a reference design, not a launch, and Nvidia's own release says a lot of it is offered on a when-and-if-available basis. I love the idea and I don't trust the timeline. Both can be true.
+
+The third answer came from AMD and HPE on Wednesday, and it's the one that feels closest to my world. If memory is the bottleneck, don't buy more memory. Stretch the memory you have.
+
+Their announcement extends the Helios rack, which HPE is now shipping as one of the first OEMs, and adds a new agentic AI rack called Helion, plus four ProLiant Gen13 servers on sixth-gen EPYC chips. The piece I keep coming back to is MEXT Predictive Memory. It moves memory pages your app isn't using onto NVMe flash, predicts which pages you'll need next, and pulls them back into DRAM before you ask. Flash pretending to be RAM, with an AI engine doing the guessing.
+
+That lands because I wrote about the memory crunch last week. Memory costs are up more than 400 percent since the start of 2024, and server vendors were repricing signed contracts at delivery. You can't code your way out of a chip shortage. But you can code your way into needing fewer chips. That's the kind of fix I understand. Not a bigger box. A smarter layer.
+
+I've never bought a server. But I know what it feels like when the tool gets expensive and the answer is software that wastes less of it. That's my whole degree, honestly.
+
+The check landed as a law on Tuesday: pay for your own power. Wednesday's answers were a $17 billion campus with a pledge and no megawatt number, a supercomputer for orbit, and software that stretches memory. I don't know if Google's campus draws a hundred megawatts or a thousand. I don't know if Kyber Galaxy ever flies. I don't know if MEXT is as clever in production as it sounds in a press release.
+
+What I know is the pattern hasn't broken. The check lands. The build answers. And the number that would let anyone verify the answer is the one nobody publishes.
+
+Sources: [Columbia County data center investment and community plan, Google](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/) · [Google to invest $17 billion in new data center campus in Georgia, Reuters](https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/) · [Google Georgia Data Center: $17 Billion Campus Announced With Power Cost Pledge, No Megawatt Figure, TechTimes](https://www.techtimes.com/articles/332115/20261203/google-georgia-data-center-17-billion-campus-announced-power-cost-pledge-no-megawatt-figure.htm) · [Google to Invest $17 Billion in New Georgia Data-Center Campus, Wall Street Journal](https://www.wsj.com/politics/policy/google-to-invest-17-billion-in-new-georgia-data-center-campus-1710d215) · [NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX, NVIDIA](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) · [Nvidia Unveils Kyber Galaxy Space Supercomputer With SpaceX for Starmind, SatNews](https://satnews.com/2026/12/02/nvidia-unveils-kyber-galaxy-space-supercomputer-with-spacex-for-starmind/) · [AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers, GlobeNewswire](https://www.morningstar.com/news/globe-newswire/9888066/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers) · [HPE and AMD Expand Partnership From Helios Racks to Enterprise Servers, Converge Digest](https://convergedigest.com/hpe-amd-helios-ai-infrastructure/)
+
+*Cover photo: Google Data Center, Council Bluffs, Iowa, by Chad Davis, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons.*
