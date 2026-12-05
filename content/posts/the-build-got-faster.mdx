@@ -1,0 +1,45 @@
+---
+title: "The build got faster. The money didn't."
+date: 2026-12-05
+excerpt: "AWS says it can bring a data center online in 12 months now, and AirTrunk just pledged $20 billion in Japan. The same week, OpenAI's revenue stalled and its suppliers' stocks fell off a cliff."
+tags: ["ai", "data-centers", "tech-news"]
+image: "/posts/the-build-got-faster.jpg"
+---
+
+Saturday morning. Coffee in my hand, phone in the other, same as always. My Python OA is still sitting there unsat. I keep telling myself this weekend. We'll see.
+
+The news this morning pulled in two directions at once, and both halves matter if you're trying to get hired in this industry.
+
+First half: the build got faster.
+
+AWS said Thursday at re:Invent that it can now bring data center capacity online about 12 months after signing a lease. It used to take around 30. Matt Wood, their chief AI and technology officer, said the trick is boring in the best way. They split a data center into rooms, about 5 megawatts each, and switch each room on as it's finished instead of waiting for the whole building. About half the electrical and mechanical work now happens in factories while the building goes up. Servers get built in parallel with the walls around them. ([Data Center Dynamics](https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/))
+
+They also say they've squeezed about 750 megawatts a year of extra capacity out of the data centers they already run, just by routing power better and fitting more instances on each server. And their footprint at the end of this year will be double what it was at the end of 2024. Double, in two years.
+
+Two honest flags before I go further. Every number in that paragraph comes from AWS. Nobody outside the company has checked them. And 12 months is when the first room goes live, not when the whole campus is done. Still. Even if the real number is 15 months, that's a different industry than 30.
+
+On Friday, on the other side of the world, AirTrunk said it will spend about $20 billion building data centers in Japan. Around 900 megawatts. A campus in Osaka, a bigger one near Tokyo, and a regional cluster built with a local partner near the power plants. First capacity in 2029. AirTrunk is the company Blackstone bought for $16.1 billion in 2024, and this takes its total planned spend in Japan past $29 billion. ([AirTrunk](https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/))
+
+So the building hasn't slowed down at all. It's speeding up. The machines that fill those rooms keep coming too.
+
+Second half: the money got tighter.
+
+Late Thursday, the Wall Street Journal reported that OpenAI ended November at about $50 billion in annualized revenue. That's roughly where it stood two months earlier. Flat. And it's almost 20 percent below OpenAI's own target for the quarter. The Journal pointed at GPT-6.2, the model that came out in mid-November, and a reception that didn't move spending the way OpenAI expected. ([MarketWatch](https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a))
+
+Friday the market answered. CoreWeave fell 12 percent. Oracle fell about 9. Nvidia fell almost 8. AMD fell 8.
+
+Here's why that hit so hard. OpenAI isn't just a customer. It's the customer. It has about $22.4 billion in contracts with CoreWeave, roughly a sixth of CoreWeave's whole backlog. Oracle has something like $300 billion tied to OpenAI, close to half its backlog. And OpenAI has promised around $750 billion of computing capacity through 2030. That's the number every data center deal this year was built on. ([Barron's](https://www.barrons.com/articles/coreweave-stock-price-oracle-openai-416630b3))
+
+The Financial Times says OpenAI is now trying to raise up to $20 billion at a $1.25 trillion valuation. A few weeks ago the plan was $30 billion at $1.4 trillion. Smaller raise, lower price.
+
+I don't know if this is a blip or the start of something. One quarter of flat revenue doesn't kill a company that did more than $10 billion in a single quarter for the first time this fall. But it does something to the story. All month the question has been whether the build can pass the check. This week the check showed up as a number on OpenAI's own spreadsheet, and the stocks of everyone who sells it compute dropped in one morning.
+
+Then there's the small story, and honestly it's my favorite one this week.
+
+Astral shipped ty 1.0 on Monday. It's a Python type checker written in Rust, from the same people who made uv and Ruff. It checks your types and runs as a language server in your editor. Astral says it's now the default type checker at OpenAI, across millions of lines of Python, and the move gave them a median 24x speedup with 73 percent less peak memory. Those are Astral's numbers, from OpenAI's own codebase, and I haven't run it myself yet. But the public benchmarks say it was the fastest checker on 16 of 18 open-source projects, and downloads grew 29 times in a year. ([explainx](https://explainx.ai/blog/astral-ty-1-0-python-type-checker-openai-december-2026))
+
+I write Python every night. My OA is in Python. A type checker that fast is the kind of thing that actually changes my day, not in a keynote way, in a "my editor stops lagging and my CI stops taking forever" way. You install it with one command, uvx ty check, and it just runs.
+
+That's the week, I guess. The buildings go up faster. The money gets realer. And the tool that helps me most is the smallest one, the one that runs on my own code and tells me when I'm wrong before anyone else has to.
+
+I still need to sit that OA. Maybe after one more coffee.
