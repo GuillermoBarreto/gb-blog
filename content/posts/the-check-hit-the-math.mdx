@@ -1,0 +1,47 @@
+---
+title: "The check hit the math"
+date: 2026-12-08
+excerpt: "The NSA asked the three biggest AI labs to stop poking at encryption, Bitcoin fell off a cliff, and the same week four companies signed a letter saying your AI's context belongs to you."
+tags: ["ai", "ai-security", "tech-news", "cryptography"]
+image: "/posts/the-check-hit-the-math.jpg"
+---
+
+Tuesday morning. Coffee in my hand, phone in the other. Same as always.
+
+My Python OA is still sitting there unsat. D335 runs to Friday. I keep doing the math on how many nights I have left, then not sitting down to do it. Classic.
+
+But the math I was reading about this morning is a different kind. The kind that holds the internet together. And the check just hit that too.
+
+Reuters reported on Sunday that the NSA is weighing sweeping restrictions on AI-powered cryptography research. Government security clearances for people doing sensitive crypto work at AI companies. Limits on what commercial AI models can do when hunting for weaknesses in encryption. And the NSA wants a first look at any major code-breaking finding before it goes public. The agency has shared the proposed rules with the companies. Reuters could not confirm whether any of it becomes a formal requirement, or who would enforce it. This is not a law yet. It is a proposal, shared quietly, and nobody knows if it lands.
+
+What is already real is the pause. Google, OpenAI and Anthropic have all stopped their AI cryptography research at the NSA's request. Anthropic has been holding since October. Google effectively stopped in November. OpenAI paused too, after The Information reported it on November 30.
+
+The reason they paused is the part that scared me. Researchers at Anthropic and OpenAI, working with unreleased models, found mathematical flaws in some widely used internet encryption. They did not crack encryption. Nobody is saying that. But the labs told the government their models were moving faster than expected on the math that could unlock it, and the government asked them to stop.
+
+On December 2 the NSA told operators of national security systems to immediately speed up their move to post-quantum cryptography. The joint government statement said the recent AI advances do not present an immediate and widespread threat. Then, within a day, eight of the biggest tech companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, put out a joint statement urging everyone to adopt the new post-quantum standards. On Saturday OpenAI and Anthropic said in their own statement that they are adding safeguards to keep their models from helping develop new attacks on widely used cryptography.
+
+I am a student learning Python, not a cryptographer. But one line in that Saturday statement kept coming back to me. The labs quoted cryptographer Shafi Goldwasser: "slowing legitimate research will not prevent adversaries from making similar discoveries." That is the whole tension in one sentence. Christopher Soghoian told Reuters the same thing in plainer words: "There is no way to maintain a monopoly over math."
+
+And the market heard all of this before anyone could explain it. Bitcoin fell below $50,000 on Friday for the first time since August 2024. It slid to about $41,700 late Friday, down roughly 16 percent on the day, and about 18 percent on the week. CrowdStrike and Palo Alto Networks each rose more than 13 percent on December 3. People were not buying a story. They were buying the check.
+
+Ethereum co-founder Vitalik Buterin said on Sunday that the cryptography behind the network's validators is "no longer comfortably safe." He said he was making decisions based on "whisper networks," because nobody has said exactly which algorithms are affected. That is the part that bothers me most. The labs found something, told the government, and the rest of us are reading press releases and guessing.
+
+Now the other story from this week.
+
+On Monday, OpenAI, Nvidia, Microsoft and Notion launched a working group called Interoperable Context. The idea is simple. The context you build up inside one AI agent, your knowledge base, skills, plugins, instructions, documents, should work in another agent too. It should belong to you, not to the platform it happens to live in. They published an open letter and invited other companies to join.
+
+It builds on standards that already exist. MCP, the protocol for connecting agents to tools and data. AGENTS.md, the file where you tell a coding agent how your repo works. I use AGENTS.md in my own repos, so this part I actually understand.
+
+But read the fine print. The letter does not promise portability for conversation histories, memories, or personalization. The most personal part of how you work with an agent is exactly the part this does not cover. And there is no timeline and no new specification. What exists is a letter, a working group, and an invitation.
+
+Anthropic is not in the group. That is worth noticing, because Anthropic built MCP and Agent Skills, the standards the group is built on. The company at the center of the cryptography pause is not at the table for the portability letter.
+
+So here is where the week leaves me. The check landed on the math that secures everything, and the labs agreed to stop looking at it. The same week, four companies signed a letter saying your data should move freely between agents, while leaving the most personal data out of it. One check says stop. The other says share. Both are about who controls the thing you built.
+
+I do not know if the crypto findings are as bad as the market thinks. The government says there is no immediate threat. Bitcoin lost a fifth of its value anyway, because "no immediate threat" and "we found something we cannot tell you about" do not sit well together. I do not know if the Interoperable Context letter becomes a real standard or just a press release with a nice name. MCP started as one company's protocol, so a letter is not nothing. But a letter is not a file format either.
+
+What I do know is the pattern has not broken. The build keeps going. The check keeps finding new places to land. This time it landed on the math itself. And the math is the one thing you cannot rebuild in a quarter.
+
+Sources: [Reuters via The Block on the NSA proposals and the pauses](https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823), [CASRAI's summary of the Reuters report](https://casrai.org/news/nsa-weighs-clearances-restrictions-ai-cryptography-research-2026), [CoinDesk on Bitcoin's Friday fall](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed), [Investopedia on the crypto selloff](https://www.investopedia.com/the-latest-cybersecurity-news-may-have-been-the-last-straw-for-crypto-investors-btc-12323411), [SiliconANGLE on the Interoperable Context launch](https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/), [PYMNTS on the Interoperable Context letter](https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/).
+
+Cover photo: Enigma-K machine of the Swiss Army, photographed by Rama, CC BY-SA 2.0, via Wikimedia Commons.
