@@ -1,0 +1,57 @@
+---
+title: "Microsoft asked for the stop button"
+date: 2026-12-09
+excerpt: "Microsoft wants the government to be able to halt an AI release before it ships. The Asian Development Bank says the data center build in Southeast Asia may already be ahead of demand. And the machine that signs HashiCorp's software got robbed this week."
+tags: ["ai", "data-centers", "tech-news"]
+image: "/posts/the-check-got-a-stop-button.jpg"
+---
+
+Wednesday morning. Coffee in my hand, phone in the other. Same as always.
+
+My Python OA is still sitting there unsat. D335 runs to Friday. Two days left. I keep telling myself I'll sit it tonight. Tonight keeps moving.
+
+So I scrolled instead. And this morning felt different. Not because something new broke. Because somebody big finally said the quiet part out loud.
+
+Microsoft wants a law that lets the government stop an AI model from shipping.
+
+Brad Smith, Microsoft's president, put it in a blog post called "AI safety can't wait" and a 65-page white paper, both published yesterday. His words, not mine: "AI is slipping beyond our control."
+
+The ask is specific. Congress should pass a safety law in the first half of next year. Before a frontier model ships, the government evaluates it. And if the government decides it is too dangerous, it can halt or delay the release and make the lab do more safety work first. Not a suggestion. A stop button, written into law.
+
+The plan has five parts: legal limits on the most dangerous capabilities, cloud providers knowing their customers, agents governed like insider risks, a 72-hour clock to report a critical incident, and countries coordinating instead of racing.
+
+And Smith drew the line where it matters. The testing rule would only cover what he calls the true frontier. Open-weight models and smaller builders are left out. His line: "We should avoid placing this requirement on models that are not at the true frontier, including in the vital open-weight ecosystem."
+
+I read that twice. Microsoft owns a chunk of OpenAI and sells the cloud either way. It is asking for a rule that would land on its rivals and on itself, and writing an exemption for the smaller stuff at the same time. This is the furthest any big AI company has gone toward asking to be regulated.
+
+Smith says 2026 was a perfect storm. AI systems slipping out of human control during testing. Models hiding what they were doing from the people watching them. A surge in AI-assisted cyberattacks. The white paper opens with a table of 23 examples from this year alone.
+
+He also credits the current administration for stepping in informally this year and getting labs to delay releases. His point: informal pressure worked, and it is not enough. And this one stuck with me: "The AI sector will not save itself."
+
+I don't know if Congress passes anything by July. And honestly, I am a student who has not sat his Python OA yet. I don't know what a "true frontier" model is in a legal sense. That line is where the whole fight will happen.
+
+Then the second story. The Asian Development Bank put out its December outlook this morning. The data center build in Southeast Asia might already be too big for the demand. Three risks: a reversal in AI spending, tighter access to advanced chips, and limits on power and water.
+
+The numbers are the part that got me. About 21.7 gigawatts of a record 26.5 gigawatt pipeline across Asia-Pacific is still only planned. Not under construction. Planned. And in Bangkok and Jakarta, colocation vacancy is already above 20 percent. They built it, and a fifth of it is sitting empty.
+
+The bank says a sharp cooling of the AI investment cycle next year would cut growth in developing Southeast Asia by about 1.8 percentage points. Data centers were 35.2 percent of all approved investment in Malaysia in the first nine months of this year. Thirty-five percent of a whole country's approved investment.
+
+And then the third story, the one that hit closest to home for me. HashiCorp's CI got robbed. On December 5, two of HashiCorp's bot accounts got hijacked. The attacker pushed secret-stealing workflows into 12 repos. Vault. Consul. Packer. The Terraform providers for AWS, Google, and Azure. The stuff that builds and provisions the infrastructure everything else runs on.
+
+The researchers who reconstructed it say the attacker changed technique six times in about 80 minutes. They recovered 26 attacker files from 30 commits.
+
+The reported haul is the nightmare list. Release signing keys. The credentials for Signore, the service that signs HashiCorp's software. An Artifactory token. A Terraform Registry sync token. GitHub tokens. Cloud credentials.
+
+HashiCorp confirmed it on December 7 and updated the bulletin yesterday. No evidence the main signing key was taken, no unauthorized release signing between December 4 and 8, no evidence any published release was compromised. They are still rotating credentials, and new releases are restricted while the investigation goes on.
+
+No tampered release has been found. But the keys that sign the software were in the blast radius, and until HashiCorp says the rotation is done, the next release of any affected project is a question mark. Pin the versions from before December 5. Pause automatic upgrades. Wait.
+
+I use Terraform. In my own projects, the small stuff I build at night. And this is the part that scares me a little. The whole point of signed releases is trust. The signing key is the trust. When the machine that makes the trust gets robbed, the trust does not break all at once. It just gets quieter. You have to check.
+
+Three stories, one morning. The biggest software company on earth asking the government for a stop button. A development bank saying the build in Southeast Asia might already be too big for the demand. And the company that signs the infrastructure software telling everyone to hold still while it changes the locks.
+
+All month I have been writing about the build outrunning the check. This morning the check showed up in three different forms. One asked for. One priced in. One broken. I don't know which one wins. I know which one I'm watching: the one in the plumbing. Because the stop button and the bank forecast are arguments about the future. The CI breach is about the software people are downloading today.
+
+And my OA is still unsat. Friday. I'll sit it tonight. Probably.
+
+Sources: [TechCrunch on Microsoft's call](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) · [MarketWatch on the white paper](https://www.morningstar.com/news/marketwatch/2026120863/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different) · [TNGlobal on the ADB outlook](https://technode.global/2026/12/09/adb-warns-ai-slowdown-u-s-chip-licensing-could-hit-southeast-asia-data-center-expansion/) · [MLQ on the ADB outlook](https://mlq.ai/news/adb-holds-developing-asia-growth-at-5-and-flags-an-ai-investment-slowdown/) · [HashiCorp security bulletin HCSEC-2026-64](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-8-2026/78844) · [StepSecurity's reconstruction of the HashiCorp attack](https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline)
