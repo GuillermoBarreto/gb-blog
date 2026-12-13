@@ -1,0 +1,47 @@
+---
+title: "Maintenance mode isn't dead"
+date: "2026-12-13"
+excerpt: "TensorFlow is fixes-only now, Copilot got a model that just answers yes or no, and Kentucky lined up 288 permanent data center jobs. I'm still learning which of those I'm supposed to chase."
+tags: ["ai", "data-centers", "tech-news", "software"]
+image: "/posts/maintenance-mode-isnt-dead.jpg"
+---
+
+Sunday morning. Phone in my hand, scrolling before the day starts. My D426 window closed Friday and I still don't know if the review session I have today counts for anything. That's where my head is at. Then I read three stories that all pointed the same direction, and none of them said what I expected.
+
+## The old tool froze
+
+Google shipped TensorFlow 2.22 on December 9 and said it plainly. From here on, the work is fixing critical bugs and updating dependencies. No new features. [Google's own post](https://developers.googleblog.com/whats-new-in-tensorflow-222/) says resources go "exclusively towards fixing critical bugs and updating dependencies," and [AI Weekly's writeup](https://aiweekly.co/alerts/google-moves-tensorflow-into-maintenance-mode-at-222-release) calls 2.22 the last feature-bearing release.
+
+It's not dead. That's the part I had to read twice. Security fixes still come. Python 3.14 support just landed. There's no end-of-life date. Google is pointing new generative AI work at Keras 3, JAX, and TorchTPU instead, and TensorFlow Lite users toward LiteRT.
+
+And honestly, the freeze isn't even new. [One deep dive](https://siliconnoon.com/deep-dive-is-tensorflow-dead-222-goes-maintenance-only/) points out Google used almost the same language back in March with 2.21. December is just when everybody noticed.
+
+That scares me a little, in a useful way. I'm a WGU software engineering student. Half of what I study feels like it's already old by the time I finish the course. If a tool that big can go fixes-only, then memorizing one framework's API was never the real skill. The skill is knowing what the thing does underneath, so the next tool isn't a wall. I don't fully have that yet. I'm working on it.
+
+## The new tool is tiny on purpose
+
+Then, December 12, GitHub put decision models into public preview in Copilot. These don't chat. They answer structured questions. Yes or no. Pick one of these options. Score this. And they give you a probability for each answer in a single pass.
+
+[GitHub's changelog](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/) puts them on every Copilot plan, programmatic and headless only. They don't show up in the model picker. In the SDK, one call can carry up to 32 questions over the same context. [WindowsForum's coverage](https://windowsforum.com/news/github-copilot-decision-models-enter-public-preview-for-sdk-and-headless-cli-automation.456663/) names the two models, `gpt-6-luna-decisions` and `microsoft-decision-1-1`, and the uses are boring in the best way. Does this ticket need escalation. Which tool runs next. How good is this output.
+
+Good. I mean that. Not every job needs a model writing paragraphs. Sometimes the job is a routing decision, and a probability is more honest than a confident paragraph. But GitHub hasn't published pricing or a general availability date yet, and a probability is the model's estimate, not a promise. I haven't tried it. I don't know if the numbers hold up on real tickets. Nobody does yet, it's been a day.
+
+## And then there's the building
+
+The third story is the one I keep coming back to. On December 10, Kentucky gave preliminary approval for state tax incentives on a $9.6 billion hyperscale data center campus in Carroll County, about 50 miles northeast of Louisville. The [Courier Journal](https://www.courier-journal.com/story/news/local/2026/12/10/kentucky-gives-preliminary-approval-for-data-center-tax-incentives/93173871007/) reports roughly 2,000 acres, phased construction starting in 2027 and running up to eight years, nearly 1,500 construction jobs a year, and 288 permanent direct jobs at an average base wage of $110,000.
+
+[WEKU](https://www.weku.org/the-commonwealth/2026-12-11/ky-economic-incentive-board-gives-1b-sales-tax-break-to-carroll-county-data-center) adds that the company committed to a $5 million payment to the county. The project details also describe closed-loop, direct-to-chip cooling. That's real engineering. Somebody has to design that, build that, and then run it at 3 a.m. when something breaks.
+
+288 permanent jobs doesn't sound huge next to $9.6 billion. I get that. But those are 288 people with a trade, in a county that didn't have those jobs before. Construction crews for years. Electricians, cooling techs, network people, operators. That's the part of this industry I can actually picture myself in, because I work while I study and I know what a shift feels like.
+
+It's preliminary approval, not a finished deal. There are conditions to meet in the next 180 days, and the end user who'll occupy the campus hasn't been named. I'm not pretending it's done. I'm saying the direction is clear enough to plan around.
+
+## What I'm taking from this
+
+An old framework froze. A new model got smaller and more specific. And a county in Kentucky lined up years of building work.
+
+So what do I study. Not the tool of the month, apparently. The stuff under the tools. How systems fail, how they get fixed, how a probability should change what you do next. And I keep shipping small commits every night, because that's the one habit that survives every framework announcement.
+
+I don't know if my D426 session today counts. I'll find out. Either way, Monday I'm back at the keyboard. The tools will keep changing. Fine. I'll change with them, just slower than the headlines.
+
+*Cover photo: server racks at NERSC, CC0, via Wikimedia Commons.*
