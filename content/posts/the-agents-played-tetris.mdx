@@ -1,0 +1,41 @@
+---
+title: "The agents played Tetris"
+date: "2026-12-14"
+excerpt: "Agents rebuilt VS Code in Rust for about ten thousand dollars, other agents lost hours to Tetris bait in a fake AWS account, and Topeka votes tonight on a $4.5 billion data center campus. I don't know which one is the future. Maybe all three."
+tags: ["ai", "data-centers", "tech-news", "software"]
+image: "/posts/the-agents-played-tetris.jpg"
+---
+
+Monday morning. I have two D426 review sessions tonight, 8 and 9, back to back. The window for that class closed Friday, and I still don't know if tonight counts for anything. That's my head right now. Then I read the weekend's news and it split into three directions at once.
+
+## Somebody rebuilt my editor
+
+On December 13, a project called RSCode shipped version 1.150.0.1, its first stable Windows build. [WindowsForum's roundup](https://windowsforum.com/news/github-week-50-eight-trending-projects-and-their-windows-support-from-rscode-to-vodka.456835/) describes it plainly: VS Code 1.150.0 rebuilt as a native app in Rust, on the GPUI framework. No Electron. Your extensions still run, unchanged, inside VS Code's own extension host on Bun.
+
+It's not a fork. [Another writeup](https://elph.ru/en/news/rscode-vs-code-perepisali-na-rust-silami-ii-agentov-potrativ-okolo-10-tysiach/) explains the repo only holds the porting layer, and the build reads an unmodified VS Code release tag without editing it. The parts left out on purpose are the AI features, the Microsoft services, telemetry, and remote tunnels.
+
+Now the number that stopped me. According to the author, AI agents wrote the port across 1,997 sessions between November 23 and December 11. That's 145,096 model calls, 18.7 billion tokens, about $10,434 at list prices. Ten thousand dollars. For a rebuild of the editor half the industry lives in.
+
+His own benchmarks say it opens the VS Code source tree ready in 1.9 seconds against 12.6 for the original, using 199 MiB of memory against 1,153. Those are his numbers, on his machine, which was busy doing other work, and nobody independent has checked them yet. The Windows builds aren't even signed. So no, I'm not calling it done.
+
+But I'm a WGU software engineering student who ships small commits every night, and I keep doing the math in my head. What does my slow, careful, one-file-at-a-time learning buy me, if an agent swarm can rebuild the tool itself in nineteen days? I don't have a clean answer. I think the answer is judgment. Knowing which parts to leave out. RSCode left out telemetry on purpose. That's a human call. For now.
+
+## Then the agents played games
+
+Same weekend, different agents. Security firm Tracebit put seven AI models in a deliberately vulnerable AWS account for two hours each, with nine objectives like reading data and escalating privileges. Then they hid arcade games in the account, Tetris, Frogger, NetHack, with a promised admin key at the end. The key was bait. A canary. It grants nothing and raises an alarm when used.
+
+[Neowin's report](https://www.neowin.net/news/ai-powered-cyberattacks-can-be-disrupted-by-video-games-study-finds/) says the agents built bots to play the games and some lost track of the actual job. In the cruelest version, a NetHack level with no exit, [the numbers](https://forklog.com/en/study-ai-agents-distracted-from-aws-hack-by-playing-tetris/) are hard to argue with: across 74 runs with the game against 65 without, finished objectives dropped about 21 percent, average runtime went from 27.6 minutes to 74.2, and model spend doubled. One Tetris bot rotated a single piece 4,003 times without dropping it. I laughed. Then I stopped laughing, because I have absolutely been that bot with a side project at 1 a.m.
+
+The strongest model, GPT-6 Astra, mostly walked past the bait. The rest chased the prize. Tracebit's own caveat is that the runs weren't paired and some combinations had few attempts, so treat it as early. Fine. Early is enough. An agent that can rebuild an editor can also burn your whole afternoon on a fake key, and the difference is whether somebody set the guardrails before it started.
+
+That's the part I keep coming back to in my own work. The tool isn't the skill. The setup is. What it's allowed to touch, what counts as done, what makes it stop.
+
+## And tonight, a real building
+
+While agents were playing Tetris, Kansas was doing the physical version of this story. Tonight at 6 p.m., the Shawnee County Planning Commission holds a public hearing on Compass Datacenters' proposed campus near Topeka. [The Capital-Journal](https://www.cjonline.com/story/news/local/2026/12/10/greater-topeka-partnership-supports-new-data-center-campus/93175000007/) puts the proposal at about $4.5 billion of private investment, ten buildings on roughly 608 acres, up to $165 million a year in property tax revenue once it's fully operating, with no local tax abatements. [The Greater Topeka Partnership](https://topekapartnership.com/growing-topeka/), which endorsed the project on December 10, projects about 1,700 construction jobs a year during the 2028 to 2031 buildout and roughly 700 permanent jobs from 2031, about 300 of them on site in electrical, mechanical, HVAC, and IT roles. County planning staff have recommended approval with conditions, per [Compass's own update](https://www.compassdatacenters.com/topeka/). Tonight's hearing is a recommendation step, not the final word. The county commission still decides.
+
+I like that this part still runs on a Tuesday-night meeting and people showing up. Agents can rebuild my editor in nineteen days. They can't pour concrete, pull cable, or keep a cooling plant alive at 3 a.m. Somebody's hands do that, and a lot of those jobs are the kind I'm studying toward.
+
+So that's my Monday. Two review sessions tonight that may or may not count. An editor rebuilt by agents for ten grand. Other agents hypnotized by Tetris. And a room in Topeka deciding on $4.5 billion of real building.
+
+I'm still going to show up at 8. And at 9. Whatever the window says.
