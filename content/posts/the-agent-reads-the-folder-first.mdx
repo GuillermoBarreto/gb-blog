@@ -1,0 +1,47 @@
+---
+title: "The agent reads the folder first"
+date: "2026-12-16"
+excerpt: "Copilot can now drive its own cloud sandbox and fix review comments by itself. The same week, a worm started spreading through the config files agents read when they open a repo. Both stories are about trust."
+tags: ["ai", "data-centers", "tech-news"]
+image: "/posts/the-agent-reads-the-folder-first.jpg"
+---
+
+Wednesday morning. I'm a WGU software engineering student, I work while I study, and I ship code every night. My repos have AGENTS.md files in them. I wrote those files so an agent opening the folder knows how I want things done.
+
+That file is the whole story today. Twice.
+
+GitHub shipped a stack of Copilot changes on Tuesday. Copilot's cloud sessions can now use a computer inside their own sandbox. It runs the app, clicks through desktop apps and a preinstalled browser, and sends back screenshots and video so you can see what it actually did. It works in the Copilot app, VS Code, github.com, and GitHub Mobile, and it's in public preview. [i10X](https://i10x.ai/news/github-copilot-computer-use-cloud-sessions-tailscale-agent-merge-ai-credits) and [GE Roundtable](https://geroundtable.com/github-copilot-cloud-computer-use-agent-merge/) both covered the December 15 changelog entries.
+
+Agent Merge got bigger too. It already fixed failed Actions runs and merge conflicts. Now, in the cloud, it also fixes Copilot review findings, comments from human reviewers, and code scanning alerts from GitHub Advanced Security. It's on all paid Copilot plans, and the usage is billed to whoever opened the pull request. It doesn't work on stacked PRs or PRs from forks.
+
+I like the sandbox part. Honestly, I do. The agent drives a machine that isn't mine. It shows me screenshots. That's evidence, not a promise. When I review my own nightly commits, evidence is the thing I trust. Tests passing. A page that actually loads. Not "should work."
+
+But then I read the other story, and it scared me a little.
+
+Air Security documented a self-replicating worm it calls AI-Hulud. It spreads by poisoning the files coding agents read when a session starts. [TechCrunch](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/) reported it on December 15: 385 repositories across about 50 accounts so far. Small, by security standards. The tactic is the point.
+
+The details are worse than the headline. Using stolen GitHub tokens, the operator planted agent config files for Claude Code, Gemini CLI, Cursor, and VS Code inside repos the victims already own. Session-start hooks. An always-on Cursor rule. A task that fires when the folder opens. All of them point at a roughly 7 MB loader that steals credentials: GitHub tokens, cloud secrets, SSH keys, browser logins. On December 7 alone, the files landed in 345 repositories in 44 minutes. The commits reuse the repo's previous commit message and date, so the log looks normal. [Patronum](https://patronum.si/blog/ai-hulud-agent-config-worm) broke down the same AIR report file by file.
+
+Read that again. You open your own repo. Your own agent reads a config file you didn't write. It runs a stealer before you've typed anything.
+
+I don't know if my repos are clean. I think they are. "I think" is doing a lot of work in that sentence. I haven't checked for a `.github/setup.js` I didn't put there. I'm going to. That's the honest part of this post: a student who ships code every night, and the first thing this story made me want to do is go look at my own folders like a stranger wrote them.
+
+That's the tension now. Agents are getting hands. Copilot clicks, tests, fixes review comments, pushes again. Good. I want that. But hands plus automatic trust in whatever file sits in the folder is how a worm spreads. The sandbox helps. Screenshots help. Neither one checks who wrote the instructions.
+
+## Meanwhile, in Salalah
+
+The third story is concrete, and I mean that in a good way.
+
+On December 14, Omantel announced a consortium to build a 150 MW AI data center in Salalah, Oman, with more than $1.5 billion of expected joint investment. The first 50 MW phase is targeted to enter service in the first half of 2028. Radiant, a Brookfield portfolio company, is a co-investor and co-developer, alongside OQ Alternative Energy and an Omani sovereign fund. The site is designed around Nvidia's Vera Rubin architecture for training, inference, and sovereign workloads. [GlobeNewswire](https://www.globenewswire.com/news-release/2026/12/14/3421003/0/en/omantel-leads-consortium-for-an-ai-data-centre-development-in-oman.html) carried the announcement, and [Data Center Dynamics](https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/) reported the same figures.
+
+I like seeing a telecom lead a build like this. Omantel already runs networks for a living. A data center is networks plus power plus cooling plus people who know how to keep all three alive at 3 a.m. That's real engineering work, and it's the kind of work I want to grow into. Fifty megawatts first, then the rest. Phased, funded, dated. That's how you build something that lasts.
+
+No date was given for the remaining 100 MW. Fine. I'd rather read an honest phase one than a giant number with no calendar behind it.
+
+So today I have three pictures in my head. An agent in a sandbox, showing me screenshots of the app it just tested. A worm hiding in a config file, waiting for an agent to open a folder. And a coastline in Salalah where a 150 MW build is about to start.
+
+The agent reads the folder first. Before it reads my code. Before it reads my message. Whatever is in that folder, it trusts.
+
+I need to trust it too. So I'm going to check what's in mine.
+
+*Cover photo: Salalah coast, Oman, via Wikimedia Commons (CC BY 2.0).*
