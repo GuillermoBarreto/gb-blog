@@ -1,0 +1,35 @@
+---
+title: "The power got approved. The keys got stolen."
+date: "2026-12-17"
+excerpt: "Louisiana approved 5,278 megawatts of new generation for Meta's Hyperion campus. Google shipped a cyber model only vetted partners can touch. And Redis confirmed someone walked into its build systems with compromised GitHub tokens."
+tags: ["ai", "data-centers", "tech-news"]
+image: "/posts/the-power-and-the-keys.jpg"
+---
+
+Thursday morning. Coffee, phone, same as always. I have a D426 review session this afternoon, and I'm a WGU software engineering student who works while he studies, so my brain is already split in two before the day even starts.
+
+Then I read Wednesday's news and it split a third way.
+
+Louisiana regulators voted 4 to 1 on December 16 to let Entergy Louisiana build seven combined-cycle gas units totaling 5,278 megawatts, plus transmission and battery storage, to serve Meta's Hyperion data center campus in Richland Parish. Four units go near the campus. Three go near Entergy's Big Cajun facility. Entergy puts the seven units at about \$12.9 billion, with in-service dates in 2030 and 2031. [Megawatt Wire](https://megawattwire.com/articles/louisiana-commission-oks-entergy-s-12-9b-gas-plan-41-for-meta) and [Entergy's own release](https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills) both report the approval. Entergy says the settlement brings more than \$4 billion in customer benefits and an average of about \$100 a year in savings for its Louisiana customers. Those are Entergy's numbers, not mine. But the scale is real either way. That's years of construction work, electricians, pipefitters, line crews, and then the people who run the campus after. Jobs like the ones I'm trying to grow into.
+
+I keep coming back to the dates. 2030 and 2031. I graduate, hopefully, long before those units turn on. The build is slower than the software. It always is.
+
+The software part moved the same day, in the opposite direction. Google launched Gemini Titanium on December 16, its first dedicated frontier cybersecurity model. It's not public. It goes only to vetted partners through a new tier called Fairwind Beacon: critical infrastructure operators, allied governments, authorized red teams. [TechCrunch](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/) reports it covers seven kinds of security work, from finding vulnerabilities to patching them to reverse engineering malware. Google says five outside research groups used it to find more than 100 zero-day vulnerabilities in 48 hours, and its Chrome team found 140 previously unknown bugs in Chromium with it. [FoneArena's writeup](https://www.fonearena.com/blog/498900/google-gemini-titanium-features.html) lists the same partner names and the same benchmark claims. All of those numbers are Google's. Nobody independent has checked them yet. I don't know if they're exactly right.
+
+What I do know is the shape of it. The strongest defensive tool Google has ever shipped, and almost nobody can touch it. That's not a criticism, exactly. A model that good at exploitation is dangerous in the wrong hands. I get it. But as a student, it means the gap between what the big labs can do and what I can learn on keeps growing. I can't practice with Titanium. I can only read about it.
+
+And then the third story, which is the one that actually scared me.
+
+Redis confirmed on December 16 that an attacker got into a service it uses to manage software test results on December 13, read stored credentials with a compromised access key, and on December 14 used compromised GitHub tokens to push malicious workflows into public and internal repositories. The workflows exposed credentials from its build systems. The attacker also took 8.4 megabytes of backup data from 26 entry-level customer databases. Redis revoked the tokens the same day, disabled GitHub Actions across 208 repositories by December 15, replaced its package signing key, and says it has found no confirmed tampering of its packages so far. [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/) and [Frame](https://frameprivacy.com/blog/redis-github-actions-signing-key-incident-2026) both walked through the timeline from Redis's own statement.
+
+26 databases. 8.4 megabytes. Small numbers. That's almost worse. It wasn't some giant heist. Somebody got a key, walked in, and took what was reachable.
+
+I ship code every night. My repos run Actions. I have tokens sitting in settings pages I barely look at. Reading the Redis story, I didn't think "that could never happen to me." I thought the opposite. If Redis, a company whose whole job is running infrastructure other people trust, can lose a signing key through a test-results service, then my little setup is held together by habits, not walls.
+
+So that's Wednesday, all three stories at once. A state approving enough generation to run a small city, for a campus that won't fully exist for years. A cyber model so capable it only goes to people on a list. And a database company rotating its keys because somebody found a way in through the side door.
+
+Power, capability, and keys. The first two keep getting bigger. The third one is still just a string of characters in a settings page, and everything depends on who holds it.
+
+I'm going to go check my own repo tokens before my review session. That part, at least, I can actually do something about.
+
+Cover photo: Entergy's Ninemile 6 power plant in Louisiana, by Chad Davis, CC BY 2.0, via Wikimedia Commons.
