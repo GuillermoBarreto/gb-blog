@@ -1,0 +1,29 @@
+---
+title: "Swap the model. Keep the work."
+date: "2026-12-18"
+excerpt: "Perplexity shipped a coding agent that lets you switch models mid-task without losing context. Mistral dropped open-weight models at ten cents a million tokens. And Micron put \$25 billion into memory packaging in New York."
+tags: ["ai", "data-centers", "tech-news"]
+image: "/posts/swap-the-model-keep-the-work.jpg"
+---
+
+Friday morning. Coffee, phone, same as always. I'm a WGU software engineering student, I work while I study, and I ship code every night. I also have D426 review sessions coming Sunday and Monday, so my head is already full before I open the news.
+
+Thursday's news still got in. All three stories were about the same thing, and none of them said it out loud. The model is becoming the replaceable part. The memory around it is not.
+
+Perplexity launched Perplexity for Engineering on December 17. It's a coding agent in its Mac app and a command line tool for macOS and Linux, for Pro, Max, and self-serve Enterprise users. [SiliconANGLE](https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/) and [Dealroom](https://dealroom.co/news/183106-perplexity-ships-coding-agent-that-switches-models-mid-task/) both covered the launch. The part I can't stop thinking about is simple. You can switch frontier models in the middle of a task, between two messages, and the work keeps its history. The conversation, the codebase knowledge, the decisions already made. All of that lives in Perplexity's harness, which it calls Code Mode, not inside any one model. You can even pair two models, one writing and one reviewing. Perplexity's headline setup uses Gemini 4 Carbon to write and Claude Opus 5.5 to review, and the company says that pairing scored 60.2 on the Artificial Analysis Coding Agent Index v2.1, first place. That number is Perplexity's claim, with a hand-picked pairing, so I'm not treating it as proof. The design is the story anyway.
+
+I feel this one in my own repos. Every time a new model drops, I have to re-explain my projects to it. The files, the rules, what I already tried. That re-explaining is the real cost, and it's mine, not the model's. If the context survives the swap, the model becomes a part I can change like a battery. Good. That's how it should work.
+
+Mistral made the same point from the price side, also on December 17. Mistral 5 Nano and Mistral 5 Flash are open-weight previews built with NVIDIA. Nano has 95 billion parameters with about 7 billion active per token. Flash has 422 billion with about 24 billion active. Both take a one-million-token context window. [The Threshold](https://thethreshold.media/blog/mistral-5-nano-flash-price-specs-license-2026) and [ITdaily](http://itdaily.com/news/software/mistral-5-nano-flash-open-models/) list the same pricing. Nano costs \$0.105 per million input tokens and \$0.30 per million output tokens on the API. Flash is exactly double. The weights are on Hugging Face if you want to run them yourself. The license is a modified MIT, free unless you're selling the model as a service or your company makes over \$1 billion a year. I'm nowhere near either problem.
+
+Ten cents a million tokens. I remember when running a decent model on my own projects felt like a subscription I had to justify. Now the question isn't can I afford to try it. It's whether the thing is any good, and whether I can tell. That's a better problem. It's also a harder one. I'm still learning, and a cheap model that sounds confident can waste more of my night than an expensive one that says it doesn't know.
+
+And then there's the physical version of the same story. Micron announced on December 17 that it will invest \$25 billion in Marcy, New York, to build its first U.S. advanced packaging site for high-bandwidth memory, the memory AI chips and data centers run on. [Micron's release](https://www.globenewswire.com/news-release/2026/12/17/3423625/0/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html) says the site should create about 18,000 total jobs at full build out, including 3,000 direct Micron jobs, with a pilot line in Wolfspeed's existing cleanroom by 2028 and production beginning in 2031. [WAMC](https://www.wamc.org/2026-12-17/micron-announces-25-billion-project-in-marcy-thousands-of-jobs-expected) reported the same numbers and noted Micron is also building a major fab near Syracuse. There's a \$150 million community fund and a workforce training facility planned at SUNY Polytechnic Institute in the deal too.
+
+2031. I'll be long out of school by then, hopefully working on the kind of systems that memory goes into. That's the part I like. Somebody is building the slow, expensive, physical layer now so the fast layer has somewhere to run later. Construction jobs, cleanroom jobs, technician jobs, engineering jobs. Real work, in a real place, for years.
+
+So Thursday, in one line. The model got swappable, the model got cheap, and the memory underneath it got a \$25 billion factory.
+
+I don't know which coding agent wins. I don't know if Mistral's previews hold up. I do know my own context, my repos, my notes, the way I work, is worth more than any single model I plug into it. I'm going to go protect that part. Then I'm going to study for Sunday.
+
+Cover photo: a researcher holding a silicon wafer in a cleanroom, public domain, via Wikimedia Commons.
