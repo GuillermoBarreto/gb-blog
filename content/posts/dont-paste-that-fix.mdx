@@ -1,0 +1,39 @@
+---
+title: "Don't paste that fix."
+date: "2026-12-20"
+excerpt: "Fake fixes under GitHub bug reports are pushing malware. TypeScript 7.1 makes you opt in before the compiler runs outside code. Nvidia reportedly wants the first five dollars of every GPU hour. Same week, same question. Who gets to run what?"
+tags: ["ai", "data-centers", "tech-news"]
+image: "/posts/dont-paste-that-fix.jpg"
+---
+
+Sunday morning. Coffee, phone, same as always. I'm a WGU software engineering student, I work while I study, and I ship code every night. I have a D426 review session this afternoon and two more tomorrow night, so my brain is already tired before the day starts.
+
+Then I read about the fake fixes and sat up a little.
+
+[BleepingComputer reported on December 19](https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/) that people are replying to GitHub bug reports with fixes that are not fixes. A researcher counted 50 malicious comments from 36 accounts across 45 repositories. Codex. Claude Code. Bambu Studio. v2rayN. Each reply is written for the bug it sits under. It says I hit the same bug. It repeats your error strings and your version numbers back to you. It invents a root cause. Then it tells you to open PowerShell and paste one line.
+
+That line builds a download address out of fragments, so the address never shows up as plain text, then fetches and runs whatever comes back. [ForeThreat checked the same issues](https://forethreat.com/news/github-fake-fix-powershell-malware-codex-claude-code-dec-2026/) and found one reply landed 38 seconds after the bug report was opened. Thirty eight seconds. Nobody reads a bug, reproduces it, and fixes it in 38 seconds. A machine wrote that, or a person with a machine did. Nobody has confirmed that part yet, and I want to be careful, but come on.
+
+The part that got me is the Claude Code one. The developer who filed the bug ran the command, restarted the app like the comment told him to, and came back saying the task lists were showing now. Why does this work, he asked. It worked because restarting fixed it. The command just rode along. That is the whole trick. Frustrated person, plausible answer, restart at the end so it feels like proof.
+
+I have pasted commands from strangers before. Not proud of it, but I have. When something is broken at midnight and I have work in the morning, my judgment gets cheap. That scares me, honestly. The defense is not being smarter. The defense is a rule I follow when I'm tired. If a fix tells me to paste a line I can't read into a terminal, I don't. Period. I don't care how well it quotes my own error message back at me.
+
+Which is why the TypeScript news landed differently for me this week.
+
+Microsoft released TypeScript 7.1 on December 17. [CodeBeast walked through it](https://www.codebeast.ai/blog/typescript-7-1-content-mappers) and [Dango Daily covered the same release](https://daily.steinslab.io/en/lang/2026-12-19-typescript-7-1-release/). The headline is content mappers. The compiler can now type-check files that aren't TypeScript, like .vue and .svelte files, by asking a mapper package for a virtual TypeScript version and mapping errors back to the real file. The compiler API is back too, split into smaller entry points, and the team measured check times dropping from 19.1 seconds to 8.77 on one project.
+
+Fine. Good release. But the detail I keep thinking about is a flag. A mapper is a program the compiler launches, so tsc won't run one unless you type --runExternalCode yourself. In VS Code you need a trusted workspace and you grant permission. Microsoft built a tool that can run outside code, and then made running it a deliberate, visible choice. That is exactly the pause the fake fix is designed to skip. One of these is how software should treat trust. The other is how attackers treat it.
+
+Then there's Nvidia, which is the same argument at data center scale.
+
+[Bloomberg reported on December 17](https://gpujournal.ai/story/nvidia-vera-rubin-revenue-share-terms-dec-17), and [TradingView carried the same terms](https://www.tradingview.com/news/gurufocus:5851cc639094b:0-nvidia-wants-the-first-5-an-hour-from-cloud-partners-gpus/), that Nvidia is proposing to keep ownership of Vera Rubin servers it puts in cloud data centers outside the US, instead of selling them. Under the reported draft terms, Nvidia takes roughly the first five dollars of every GPU hour the provider rents out. The provider keeps the band up to about eight dollars. Anything above that gets split, ratio not reported. Multi-year commitments. Maybe the right to rent idle servers back. Nvidia declined to comment, the terms are still being negotiated, and they could change. So this is a reported draft, not a price list. I know that.
+
+Still. Sit with the shape of it. The company that makes the hardware wants to stay the owner of the hardware, sitting in somebody else's building, first in line on the rental money. At eight dollars an hour, that's five to Nvidia and three to the operator who pays for power, cooling, staff, and the building. I don't know if providers sign that. I don't know if they have a choice, which is a different question, and I'm not going to pretend I can answer it from my kitchen table.
+
+What I do see is the pattern, because it's the same one from my own repos, just bigger. Who runs the code. Who owns the machine. Who said yes, and did they actually read what they said yes to.
+
+I'm a student. I don't run a data center and I don't maintain a compiler. I run a few small repos at night after work, and my whole security model is me, tired, reading a diff. This week told me that model is exactly what gets attacked, at every size. The fake fix attacks the tired person. TypeScript built a flag for the tired person. Nvidia is negotiating over who the tired person even is.
+
+My rule stands. Don't paste that fix. Type the flag yourself, on purpose, or don't run it.
+
+*Cover photo: "Code on computer monitor" by Markus Spiske, CC0, via Wikimedia Commons.*
