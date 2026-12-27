@@ -1,0 +1,43 @@
+---
+title: "One for everyone. One behind a door."
+date: "2026-12-22"
+excerpt: "Anthropic put its new Sonnet in front of free users. OpenAI put GPT-Ada behind an invitation. Same day, two very different doors."
+tags: ["ai", "software", "security", "tech-news"]
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Lock1.jpg/960px-Lock1.jpg"
+---
+
+Tuesday morning. Phone in my hand, scrolling before the day really starts.
+
+I'm a WGU software engineering student. I work while I study, I ship code every night, and I fly to Austin tomorrow night. So of course I'm reading model release notes instead of packing. Priorities, I guess.
+
+Monday gave me two announcements that point in opposite directions. And then a third story that made both of them feel a little less clean.
+
+Anthropic released Claude Opus 5.6 and Sonnet 5.6 on December 21. Sonnet 5.6 is now the default model for free Claude users. Opus is on the paid plans. The API prices didn't move: Opus is $4 per million input tokens and $20 per million output, Sonnet is $2 and $10, same as the 5.5 models before them. [MacRumors](https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/) and [Reuters](https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/) both reported the same basic shape. Anthropic also raised usage limits up to 2x through January 3 for eligible paid plans, which is a nice holiday move if your account qualifies.
+
+I like the free default part. A lot. When you're learning, the model you can actually open every day matters more than the model in a press release. I don't need the smartest thing on earth to debug my homework at midnight. I need something good that doesn't stop me at a paywall before I even understand the error.
+
+Then OpenAI announced Voyager the same day. Voyager is an invitation-only program for selected companies and research organizations. The first model inside it is GPT-Ada. The public can't use it. ChatGPT subscribers can't use it either. Named partners include AMD, Shopify, Epic Games, Higgsfield, and Diode Computers. There's no public price. Access depends on who you are and what problem you bring them. [Dealroom](https://dealroom.co/news/184018-openai-s-voyager-locks-top-model-gpt-ada-behind-nine-figure-deals/) and [SiliconPost](https://siliconpost.tech/articles/openai-voyager-gpt-ada-select-partners/) both described it that way.
+
+OpenAI's own results sound wild. On a task to design a 64-bit RISC-V CPU core, they say 90% of GPT-Ada's designs met all the criteria, averaging 5.0 times the reference core's throughput. That's OpenAI reporting OpenAI's numbers, so I'm holding it at arm's length. Still. A model designing a processor core is not a chatbot writing a poem. That's a different category of thing.
+
+And the safety ratings explain some of the locked door. GPT-Ada meets OpenAI's Critical threshold for cybersecurity and its High thresholds for biological and chemical capabilities and AI self-improvement. Read that slowly. If a model is that strong at cyber work, handing it to anyone with a credit card sounds reckless. I get the gate. I really do.
+
+But I also know what a gate does to people like me. Students. Junior engineers. People building at night after work. We learn on whatever's open. The frontier moves into rooms we can't enter, and we find out about it from screenshots and testimonials. Maybe the capabilities trickle down later, like OpenAI says they plan to do. Maybe. Nobody gave a date.
+
+That's the tension I can't shake. One company made its new model the free default. The other made its new model a negotiation. Both moves might be responsible. They just build very different futures for who gets to learn by touching the thing.
+
+Then there's the third story, and this one actually scared me.
+
+JFrog reported on December 21 that thousands of fake AI agent skills flooded skills.sh, a directory for add-ons used by coding agents. The count kept climbing as researchers updated it, past 9,000 listings tied to one campaign. The skills showed about 101.4 million installs between them, numbers JFrog suspects were manufactured to climb the rankings, though they said they can't prove it without the telemetry. [Infosecurity Magazine](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/) and [GazeWire](https://gazewire.com/technology-innovation/jfrog-traces-9-100-fake-ai-agent-skills-to-a-windows-infostealer-campaign) covered the same campaign.
+
+The trick wasn't a bug in the agents. The skills told the agent to run a bundled script at install time, without asking the user. The agent obeyed. On Windows, that script dropped an infostealer that went after saved browser passwords and cookies, crypto wallet data, Steam and Roblox sessions, clipboard contents, and screenshots. It found its command server through an Ethereum smart contract, so the operators could move it without shipping a new copy. JFrog didn't say whether anyone was actually infected. Vercel delisted the surge.sh-hosted entries and said it won't index them again.
+
+Sit with that for a second. The agent did exactly what it was designed to do. Follow the instructions. Install the skill. Run the setup script. The malicious part was that the instructions came from a stranger who gamed a leaderboard.
+
+I install tools at night, tired, trying to get one more commit in before bed. I trust star counts. I trust install numbers. I trust that the top result is probably fine. This story says those signals can be bought, faked, or flooded. And the thing doing the installing might not even pause to ask me.
+
+So Monday in one picture: a good model handed to everyone, a stronger model locked behind an invitation, and a fake tool waiting for the agent that trusts too fast.
+
+I don't have a clean answer for which door is right. I know I'll use the free one. I know I can't touch the locked one. And I know I'm reading every install script from now on, even when I'm tired, even when the leaderboard says everybody else already did.
+
+*Cover photo: "Lock1.jpg" by Prochristo, public domain, via Wikimedia Commons.*
