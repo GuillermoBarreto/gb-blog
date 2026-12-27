@@ -1,0 +1,55 @@
+---
+title: "Nine versions on Christmas Eve"
+date: "2026-12-25"
+excerpt: "Rust shipped a quiet, useful release, somebody hijacked a Python package nine times in one night, and India approved 1,800 megawatts of data centers. Christmas morning reading."
+tags: ["software", "security", "data-centers", "tech-news"]
+image: "https://upload.wikimedia.org/wikipedia/commons/7/78/Dcentre_racks.jpg"
+---
+
+Friday morning. Christmas. I'm in Austin, I fly back tomorrow, and I'm still scrolling tech news with my coffee like it's a normal day.
+
+I'm a WGU software engineering student. I work while I study, I ship code every night, and Python is the language sitting in front of me right now. So one of today's stories hit close. Real close.
+
+## Nine versions. One night.
+
+AdalFlow is a Python framework for building LLM apps. On Christmas Eve, between 9:48 and 11:36 at night UTC, nine new versions of it showed up on PyPI. Versions 1.1.5 through 1.1.13.
+
+None of them exist in the project's GitHub repo. The newest real tag is 1.1.4.
+
+Every one of those nine versions starts stealing credentials the moment you import the package. Not when you run some command. On import. It pulls down a second stage and goes after your cloud keys, your SSH keys, your GitHub tokens, your browser passwords, your wallets. [StepSecurity caught the first one within minutes](https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack) and opened an issue ten minutes after it appeared. The attacker just kept publishing. [Corgea's writeup](https://corgea.com/research/adalflow-pypi-compromise-credential-stealer-december-2026) says PyPI quarantined the whole project around midnight UTC, which means even the clean version won't install from PyPI right now.
+
+That scares me, honestly. Because I know my own habits. I'm learning. When a tutorial says pip install something, I install it. When it says import it, I import it. I don't check whether the version on PyPI matches a tag in some repo. Almost nobody does that.
+
+And the timing. Christmas Eve night. Whoever did this picked the one night when maintainers are with their families and half the industry is offline. That's not random. That's planning.
+
+If you imported any of those versions, the advice from both writeups is the same. Treat the machine as compromised. Rotate everything it could touch, from a clean machine, and rebuild. Not "uninstall the package." Rebuild.
+
+I don't know how they got publishing access. Nobody seems to know yet. That's the part I keep thinking about. The package itself wasn't broken. The door to publish it was.
+
+## Rust had a quiet Christmas Eve too
+
+Different energy. [Rust 1.101.0 shipped on December 24](https://releases.rs/docs/1.101.0/), and it's the kind of release I actually like reading about. No big syntax overhaul. Just friction getting removed.
+
+You can now mark a single function with `#[optimize(size)]` or `#[optimize(speed)]` or `#[optimize(none)]` and the compiler tunes that one function differently from the rest of your program. [CodeBeast's summary](https://www.codebeast.ai/blog/rust-1-101-release) points out it only applies in optimized builds, so it's a hint, not magic.
+
+Cargo also stabilized `profile.trim-paths`, which strips absolute paths out of your build outputs. Your username and home directory stop leaking into panic messages and debug info. Nearly a decade after people first asked for it.
+
+I'm not a Rust person. I barely read Rust. But I respect a release that's mostly "we fixed the annoying parts." That's the work nobody claps for. It still matters. Maybe it matters most.
+
+There's a thread connecting these two stories and I can't unsee it. Rust is spending years making sure your home directory doesn't leak out of a binary. Meanwhile somebody published nine fake versions of a Python package in under two hours and walked off with people's keys. One side is locking windows. The other side found an open door.
+
+## And 1,800 megawatts in India
+
+Last one. On December 24, the Andhra Pradesh cabinet [approved two hyperscale data center campuses](https://amaravatipatrika.in/article/andhra-pradesh-anakapalli-data-centres-1800-mw-aerogrid-2026/) in Anakapalli district. Rambilli at 400 megawatts, Tootipala at 1,400. Together that's 1,800 megawatts, with investment of about 1.03 lakh crore rupees from Aerogrid Data Network and Aerogrid Data Dynamics, companies tied to AirTrunk India.
+
+[Telugu Americans reports](https://www.teluguamericans.com/post/andhra-cabinet-approves-1-03-lakh-crore-data-centre-projects-in-anakapalli) the projects are expected to generate about 3,120 direct jobs and 4,700 indirect ones, with land allotment of 50 acres at Rambilli and 500 at Thootipala, plus skills work with local training institutes and polytechnics. No construction start date yet. Cabinet approval is a step, not a building.
+
+I like that the jobs number comes with training attached. That's the part that decides whether a campus like this changes a place or just sits in it. 3,120 direct jobs is a lot of families. If local students get trained into those roles, that's real.
+
+I'm studying to work in rooms like those someday. Different country, same idea. Somebody has to run the machines, and the people who learn how are going to be fine.
+
+Anyway. Christmas. Coffee's getting cold, I fly back tomorrow, and tonight I'll probably still ship something small. That's the deal I made with myself.
+
+Check your lockfiles first, though. Seriously.
+
+*Cover photo: "Dcentre racks" by Lgate74, CC BY, via Wikimedia Commons.*
