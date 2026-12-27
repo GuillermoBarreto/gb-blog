@@ -1,0 +1,43 @@
+---
+title: "A new language. And a farm that stays a farm."
+date: "2026-12-24"
+excerpt: "Christmas Eve in Austin. A brand new programming language called Blood, and a huge data center campus proposed near South Bend, planned around a working farm."
+tags: ["software", "data-centers", "tech-news"]
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Indy_farmland.jpg/960px-Indy_farmland.jpg"
+---
+
+Thursday morning. Christmas Eve. I woke up in Austin, I fly back on the 26th, and I'm still scrolling tech news with my coffee like it's a normal day.
+
+I'm a WGU software engineering student. I work while I study and I ship code every night. South Bend is where I'm headed in January. So two stories grabbed me today, and neither one is a new AI model. Good. I needed that.
+
+First one. A new programming language dropped this week. It's called Blood.
+
+Anomaly, the company behind the OpenCode coding agent, published it on December 22. Version 0.0.19. First public release, MIT licensed, and they call it early pre-alpha themselves. Within two days the repo passed 7,900 stars. That's insane for a language nobody had heard of last week. ([TechMeasured](https://techmeasured.com/repos/anomaly-blood-language-0-0-19-compiler-source-pre-alpha-what-it-does-limits), [Flavio Copes](https://flaviocopes.com/blood/))
+
+Blood is a systems language. The kind of work you'd pick Rust or C++ for. It compiles to native code and WebAssembly. Memory safety gets checked at compile time, with no garbage collector and no lifetime annotations. If you've ever fought Rust's borrow checker, you already know why that sentence gets attention.
+
+The part I keep thinking about is smaller than that. In Blood, a function has to declare what it needs. Filesystem, clock, network. Right there in the signature. And how it can fail. So a test can swap in a fake filesystem and never touch your disk.
+
+I write code every night and I still discover hidden dependencies the hard way, in a test, at midnight. A language that makes a function confess up front? That I understand. That scares me a little too, because it would expose how much of my own code just reaches for whatever it wants.
+
+Now the honest part. It's pre-alpha. Anomaly says it will change a lot, with no backward compatibility before 1.0. The ownership checker still accepts some unsafe programs. The crypto and TLS haven't been audited, and they tell you to put a real server in front of it. I respect that honesty. I'm not putting it near anything real, and neither should you. But I'm going to try it on something small. A CLI tool nobody depends on. That's how I learn anything.
+
+Second story, and this one is close to home. Or close to where home is about to be.
+
+Flywheel Infrastructure wants to build a data center campus in Greene Township, near South Bend. Project Wrigley. About 627 acres, roughly $13 billion at full build, 200 to 250 permanent jobs, and an estimated $42 million a year in property taxes. The company says it's not asking for a tax abatement. ([South Bend Tribune](https://www.southbendtribune.com/story/news/local/2026/12/23/flywheel-infrastructure-seeks-to-build-data-center-near-south-bend/93362163007/), [Construction Sentinel](https://constructionsentinel.com/news/flywheel-project-wrigley-data-center/))
+
+The detail I love: it's planned around a farm that stays in operation. The surrounding fields stay in farming. The site sits next to an existing industrial area. Buildings no taller than 40 feet, closed-loop cooling, power added in phases on the utility's schedule, up to about 1,000 megawatts at full build.
+
+Nothing is approved yet. There's a public hearing on the rezoning on January 19, and the county council decides after that. That's the process working the way it's supposed to. People show up, facts come out, then a vote.
+
+I'm moving to that area in January to work in data centers. So yeah, I read this one twice. Two hundred plus permanent jobs and that kind of tax revenue in the county I'm about to live in. That's not abstract to me anymore. That's my neighborhood, my roads, my schools' budget.
+
+Two builds, same week. One is a language at version 0.0.19 that might break your code next month. The other is 627 acres that might not get approved at all.
+
+Both of them are people betting years on something that doesn't exist yet. I don't know if Blood survives. I don't know if Project Wrigley gets built. Nobody does, and anybody who says otherwise is selling something.
+
+What I know is smaller. I'm a student who ships code at night, and next month I start working around the biggest machines I've ever seen. Watching people build new things, carefully, in public, with the limits written down. That still gets me.
+
+Merry Christmas. Go try the small thing. Leave the production server alone.
+
+*Cover photo: Indiana farmland from the air, by Wjmummert, public domain via Wikimedia Commons.*
