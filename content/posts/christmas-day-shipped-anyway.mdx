@@ -1,0 +1,57 @@
+---
+title: "Christmas Day shipped anyway"
+date: "2026-12-26"
+excerpt: "Ruby 4.1 and vLLM 0.36 both landed on Christmas Day, and a former aluminium smelter in Australia is lining up to become a data center campus. Nobody took the holiday off."
+tags: ["software", "data-centers", "tech-news"]
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Lang_Street_in_Kurri_Kurri.jpg/960px-Lang_Street_in_Kurri_Kurri.jpg"
+---
+
+Saturday morning. I'm in Austin, I fly back this afternoon, and I'm scrolling tech news with my coffee like it's a normal day.
+
+I'm a WGU software engineering student. I work while I study, and I ship code every night. So I respect a holiday release. I also know exactly what it costs somebody.
+
+Christmas Day shipped anyway. Twice.
+
+Ruby 4.1.0 came out on December 25. That's the tradition, apparently. Ruby ships on Christmas. I didn't know that, and now I can't unknow it ([Linux Updates](https://linuxupdates.org/article/ruby-4-1-released-zjit-production), [CodeBeast](https://www.codebeast.ai/blog/ruby-4-1-release)).
+
+The headline is ZJIT. It's the newer just-in-time compiler, the thing that makes Ruby code run faster while it's running. In 4.0 it was experimental. In 4.1 the team says it's ready for production.
+
+But I like how honest they are about it. On their own benchmarks, ZJIT beats the older YJIT on 30 of 49 tests. On the 16 tests closest to real applications, it's about 3% slower on average. They printed that. In the release announcement.
+
+That's rare. Most release notes only show you the wins.
+
+Memory dropped too. Their Rails benchmark uses 96 MB now, 16% less than Ruby 4.0, the lowest since Ruby 3.2. And Ractors, Ruby's way of running work in parallel, got their own garbage collection, so one worker cleaning up doesn't stop all the others. One write-up put a 16-worker job at 0.96 seconds, down from 8.27 ([Innovative Production](https://innovative-production.jp/en/news/ruby-4-1-0-released-zjit-production-ractor-local-gc-8-6x-windows-yjit-2026)).
+
+I don't write Ruby. I might never write Ruby. But "try both, keep whichever is faster for your app" is advice I trust, because it admits the answer depends.
+
+Then there's vLLM. Also December 25. Also not a small patch.
+
+vLLM is the open-source engine a lot of teams use to run AI models on their own servers instead of paying an API. Version 0.36.0 landed Christmas morning with 1,055 commits from 427 contributors, 17 days after the last release ([AgentsCamp](https://agentscamp.com/news/2026-12-25-vllm-0-36-0-rust-messages-fa4-fp8-kv), [TSN](https://tsnmedia.org/vllm-v0-36-0-holiday-release/)).
+
+427 people. On a release that shipped on Christmas.
+
+It adds Qwen4 MoE support across NVIDIA, AMD, and Intel hardware. Three chip brands, one release. It adds faster attention paths on Hopper GPUs, and Anthropic-style message endpoints in its Rust frontend.
+
+And it removes things. Old kernels, a gRPC service, some packages. One summary said it plain: read the removal list against your deployment first, then take the gains ([Midnight AI](https://www.midnightai.dev/2026/12/vllm-0-36-0-qwen4-moe-anthropic-messages.html)).
+
+That's the part I'm still learning. Shipping isn't only adding. Sometimes shipping is deleting the old path so the new one can actually be maintained. I hold onto old code too long. I know it.
+
+The speed numbers in those notes are the project's own measurements, no independent benchmark cited. Fine. They said so. Same honesty as Ruby, different corner of the stack.
+
+Last one. A town in Australia called Kurri Kurri, in the Hunter region. There used to be an aluminium smelter there. It closed in 2012.
+
+AirTrunk wants to build a data center campus on that site. About 550 megawatts of total power, 352 megawatts of IT load, roughly A$3.7 billion for the fit-out stage. AirTrunk's own update says more than 350 ongoing jobs ([AustraliaQuant](https://australiaquant.com/news/anthropic-airtrunk-kurri-kurri-data-centre-lease-accc-cleared/), [Mingtiandi](https://www.mingtiandi.com/real-estate/data-centres/anthropic-set-to-lease-space-at-airtrunks-2-4b-nsw-data-centre)).
+
+This week it moved. On December 22, Australia's competition regulator cleared Anthropic to lease space there without a full merger review. How much space, what price, how long. None of that is public. The state planning approval is still pending, and a commission makes the final call ([Certified Strategic](https://certifiedstrategic.com/insights/anthropic-airtrunk-kurri-kurri-lease-accc), [DC Info](https://dcinfo.com.au/news-anthropic-airtrunk-kurri-kurri-accc-20261223.html)).
+
+A smelter site becoming a data center campus. Heavy industry out, heavy compute in, same ground, same grid connection country. AirTrunk says it will cover the whole cost of its grid connection, including a new substation on site.
+
+I don't know if it gets approved. Nobody does yet. But I like the shape of it. Reuse the industrial land. Put the jobs where the jobs used to be.
+
+Three stories, one thread I keep seeing. Ruby telling you where it's slower. vLLM deleting old code in public. A campus that still needs permission before it exists.
+
+None of it is finished. All of it shipped anyway.
+
+I fly home today. My code ships tonight, same as always. Smaller than 1,055 commits. Still counts.
+
+*Cover photo: "Lang Street in Kurri Kurri" by Bidgee, via Wikimedia Commons.*
