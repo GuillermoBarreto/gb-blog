@@ -1,0 +1,41 @@
+---
+title: "The defaults do the work now"
+date: "2026-12-27"
+excerpt: "Gin shipped a safer timeout by default, Vercel started picking the model for you, and Ant dropped 560 billion parameters under MIT. Saturday was quiet. The defaults weren't."
+tags: ["software", "ai", "tech-news"]
+image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/NOIRLab_HQ_Server_Racks_%286V6A0404-CC%29.jpg/960px-NOIRLab_HQ_Server_Racks_%286V6A0404-CC%29.jpg"
+---
+
+Sunday morning. I flew back from Austin yesterday, so today is coffee, phone, and catching up on what shipped while I was traveling. I'm a WGU software engineering student. I work while I study, and I ship code every night. That last part is why defaults matter to me. When you're tired, you take the default. Everybody does.
+
+Saturday's news was basically three defaults changing at once.
+
+First, Gin. [Gin v1.13.0 came out December 26](https://gin-gonic.com/en/blog/news/gin-1-13-0-release-announcement/). If you don't know Gin, it's a popular web framework for Go, the thing a lot of people reach for when they build an API. The headline feature is support for HTTP `QUERY`, a new method from RFC 10008 that lets a client send query parameters in the request body. [DevNews covered the same release](https://devnews.app/news/gin-v1-13-0-released-with-http-query-support) and flagged the part I care about more.
+
+The timeout.
+
+Servers started the normal Gin way now get a 10 second limit for reading request headers. Before, if you didn't set that yourself, you didn't have it. That's it. That's the whole story, and I love it. A slow client holding a connection open is not some exotic attack. It's Tuesday. The framework just decided the safe thing should be the thing you get when you do nothing.
+
+There are catches, because there are always catches. Gin 1.13 needs Go 1.26 or newer. And if you register a `QUERY` handler on a path and also use `Any` on that same path, it can panic on the duplicate route. Fine. Read the upgrade notes. That's still cheaper than learning about header timeouts from an incident.
+
+Second, Vercel. [Auto Routing went into public beta on AI Gateway on December 26](https://agentscamp.com/news/2026-12-27-vercel-ai-gateway-auto-routing-beta). You send `vercel/auto` as the model name, and a small decision model rates how hard your request is. Light, Standard, Advanced, Frontier. Then the gateway picks a model that fits that tier, watching price and prompt caching. [Another write-up from the same weekend](https://theaisignal.dev/posts/vercel-auto-routing-beta) points out the detail that sold me: while a conversation's cache is warm, it stays on the same model instead of jumping to a cheaper one and paying to reprocess everything.
+
+No routing surcharge. You pay for the model that answered, plus the little decision call when one runs. It needs AI SDK 6 or newer, and bring-your-own-key isn't supported in the beta. That last part will kill it for some teams. I get that.
+
+But think about what changed. Picking a model used to be your job, hardcoded, one choice for every request whether the request was "fix this typo" or "redesign this system." Now the default is a router. I'm still learning, so maybe I'm wrong, but that feels like the direction everything is going. The skill stops being "which model" and starts being "did the router choose well, and can I prove it." The decision shows up in the response metadata, so at least you can check its work. Good. A default you can't inspect is just a guess with confidence.
+
+Third, the big one. Literally. [Ant Group open-sourced Ling-3.3-flash on December 26](https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale). 560 billion parameters total, 25 billion active per token, a 1 million token context window, text and image and video in, MIT license. [Tech Insider's breakdown](https://tech-insider.org/ling-3-3-flash-560b-open-weights-25b-active-mit-license-ant-group/) notes the weights hit Hugging Face on December 24 and Ant announced it on the 26th, and that its Artificial Analysis score jumped from 30 to 41 against the previous version at the same size.
+
+Same size. Eleven points. Eighteen days after the last one, give or take.
+
+I can't run this thing. The weights are around 567 GB and the recipes want eight big GPUs. My setup is a student setup. So for me "open weights" here means the API price matters more, and Ant lists about $0.35 per million input tokens and $1.40 per million output. That's cheap enough to actually experiment with, which is the part that matters when you're learning and every dollar is real.
+
+And the throughput claim, up to 2.75 times faster on long code-generation requests, is Ant's own number on Ant's own setup. Treat it that way. I haven't tested any of this. I'm reading release notes on a Sunday like everybody else.
+
+So that's Saturday. A framework made the safe timeout the default. A gateway made model-picking the default. A lab made a frontier-size model free to download, even if almost nobody can run it at home.
+
+None of that is loud. All of it changes what a beginner like me gets on day one, before I've earned any opinions. I used to think skill was knowing every setting. More and more, I think skill is knowing which defaults to trust, which ones to check, and which ones to turn off on purpose.
+
+The defaults do the work now. I still have to do the checking.
+
+*Cover photo: server racks at NOIRLab Headquarters in Tucson, Arizona, by NOIRLab/NSF/AURA/T. Slovinský, CC BY 4.0, via Wikimedia Commons.*
